@@ -1,0 +1,3562 @@
+[
+ {
+  "_id": "1000000001",
+  "nombre": "Carlos Andrés",
+  "apellido": "Pérez Gómez",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería de Sistemas",
+  "correo_institucional": "carlos.perez@unal.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Usaquén",
+   "placas": [
+    "ABC001"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 48,
+   "suma_calificaciones": 206,
+   "promedio": 4.29,
+   "respondidas": 15,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000002",
+  "nombre": "Luisa Fernanda",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad Javeriana",
+  "programa": "Medicina",
+  "correo_institucional": "l.martinez@javeriana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Chapinero",
+   "placas": [
+    "ABC002"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 39,
+   "suma_calificaciones": 164,
+   "promedio": 4.21,
+   "respondidas": 13,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000003",
+  "nombre": "Mateo",
+  "apellido": "Rodríguez Silva",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Industrial",
+  "correo_institucional": "m.rodriguez@uniandes.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Suba",
+   "placas": [
+    "ABC003"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 67,
+   "suma_calificaciones": 266,
+   "promedio": 3.97,
+   "respondidas": 21,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000004",
+  "nombre": "Valeria",
+  "apellido": "Gómez Castro",
+  "universidad": "Universidad del Rosario",
+  "programa": "Economía",
+  "correo_institucional": "v.gomez@urosario.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Teusaquillo",
+   "placas": [
+    "ABC004"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 71,
+   "suma_calificaciones": 303,
+   "promedio": 4.27,
+   "respondidas": 8,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000005",
+  "nombre": "Alejandro",
+  "apellido": "Torres Vargas",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Administración",
+  "correo_institucional": "a.torres@unisabana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Engativá",
+   "placas": [
+    "ABC005"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 73,
+   "suma_calificaciones": 264,
+   "promedio": 3.62,
+   "respondidas": 8,
+   "eliminadas": 4
+  }
+ },
+ {
+  "_id": "1000000006",
+  "nombre": "Daniela",
+  "apellido": "Rojas Morales",
+  "universidad": "Universidad Nacional",
+  "programa": "Arquitectura",
+  "correo_institucional": "d.rojas@unal.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Kennedy",
+   "placas": [
+    "ABC006"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 61,
+   "suma_calificaciones": 248,
+   "promedio": 4.07,
+   "respondidas": 32,
+   "eliminadas": 2
+  }
+ },
+ {
+  "_id": "1000000007",
+  "nombre": "Santiago",
+  "apellido": "Londoño Mejía",
+  "universidad": "Universidad Javeriana",
+  "programa": "Ingeniería Civil",
+  "correo_institucional": "s.londono@javeriana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Fontibón",
+   "placas": [
+    "ABC007"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 102,
+   "suma_calificaciones": 438,
+   "promedio": 4.29,
+   "respondidas": 66,
+   "eliminadas": 4
+  }
+ },
+ {
+  "_id": "1000000008",
+  "nombre": "Mariana",
+  "apellido": "Ortiz Herrera",
+  "universidad": "Universidad de los Andes",
+  "programa": "Derecho",
+  "correo_institucional": "m.ortiz@uniandes.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Barrios Unidos",
+   "placas": [
+    "ABC008"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 71,
+   "suma_calificaciones": 313,
+   "promedio": 4.41,
+   "respondidas": 4,
+   "eliminadas": 2
+  }
+ },
+ {
+  "_id": "1000000009",
+  "nombre": "Juan Pablo",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad El Bosque",
+  "programa": "Ingeniería de Sistemas",
+  "correo_institucional": "j.ramirez@unbosque.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Usaquén",
+   "placas": [
+    "ABC009"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 58,
+   "suma_calificaciones": 188,
+   "promedio": 3.24,
+   "respondidas": 49,
+   "eliminadas": 2
+  }
+ },
+ {
+  "_id": "1000000010",
+  "nombre": "Camila",
+  "apellido": "Jiménez Morantes",
+  "universidad": "Pontificia Universidad Javeriana",
+  "programa": "Ingeniería de Sistemas",
+  "correo_institucional": "c.jimenez@javeriana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Chapinero",
+   "placas": [
+    "ABC010"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 61,
+   "suma_calificaciones": 277,
+   "promedio": 4.54,
+   "respondidas": 40,
+   "eliminadas": 3
+  }
+ },
+ {
+  "_id": "1000000011",
+  "nombre": "Felipe",
+  "apellido": "Castro Marín",
+  "universidad": "Universidad Nacional",
+  "programa": "Matemáticas",
+  "correo_institucional": "f.castro@unal.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Suba",
+   "placas": [
+    "ABC011"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 49,
+   "suma_calificaciones": 216,
+   "promedio": 4.41,
+   "respondidas": 4,
+   "eliminadas": 3
+  }
+ },
+ {
+  "_id": "1000000012",
+  "nombre": "Isabella",
+  "apellido": "Morales Vega",
+  "universidad": "Universidad de los Andes",
+  "programa": "Medicina",
+  "correo_institucional": "i.morales@uniandes.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Teusaquillo",
+   "placas": [
+    "ABC012"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 60,
+   "suma_calificaciones": 274,
+   "promedio": 4.57,
+   "respondidas": 34,
+   "eliminadas": 3
+  }
+ },
+ {
+  "_id": "1000000013",
+  "nombre": "Esteban",
+  "apellido": "Pineda Silva",
+  "universidad": "Universidad Javeriana",
+  "programa": "Contaduría",
+  "correo_institucional": "e.pineda@javeriana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Engativá",
+   "placas": [
+    "ABC013"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 62,
+   "suma_calificaciones": 262,
+   "promedio": 4.23,
+   "respondidas": 52,
+   "eliminadas": 6
+  }
+ },
+ {
+  "_id": "1000000014",
+  "nombre": "Gabriela",
+  "apellido": "Suárez Ruiz",
+  "universidad": "Universidad del Rosario",
+  "programa": "Jurisprudencia",
+  "correo_institucional": "g.suarez@urosario.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Kennedy",
+   "placas": [
+    "ABC014"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 63,
+   "suma_calificaciones": 287,
+   "promedio": 4.56,
+   "respondidas": 52,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000015",
+  "nombre": "Nicolás",
+  "apellido": "Hernández Gil",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Comunicación",
+  "correo_institucional": "n.hernandez@unisabana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Fontibón",
+   "placas": [
+    "ABC015"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 64,
+   "suma_calificaciones": 180,
+   "promedio": 2.81,
+   "respondidas": 55,
+   "eliminadas": 0
+  }
+ },
+ {
+  "_id": "1000000016",
+  "nombre": "Sara",
+  "apellido": "Vargas Duarte",
+  "universidad": "Universidad Nacional",
+  "programa": "Biología",
+  "correo_institucional": "s.vargas@unal.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Barrios Unidos",
+   "placas": [
+    "ABC016"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 55,
+   "suma_calificaciones": 239,
+   "promedio": 4.35,
+   "respondidas": 18,
+   "eliminadas": 1
+  }
+ },
+ {
+  "_id": "1000000017",
+  "nombre": "David",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Economía",
+  "correo_institucional": "d.mendoza@uniandes.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Usaquén",
+   "placas": [
+    "ABC017"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 57,
+   "suma_calificaciones": 160,
+   "promedio": 2.81,
+   "respondidas": 46,
+   "eliminadas": 7
+  }
+ },
+ {
+  "_id": "1000000018",
+  "nombre": "Paula",
+  "apellido": "Ríos Cárdenas",
+  "universidad": "Universidad Javeriana",
+  "programa": "Psicología",
+  "correo_institucional": "p.rios@javeriana.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": false,
+   "zona_principal": "Chapinero",
+   "placas": [
+    "ABC018"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 57,
+   "suma_calificaciones": 214,
+   "promedio": 3.75,
+   "respondidas": 17,
+   "eliminadas": 5
+  }
+ },
+ {
+  "_id": "1000000019",
+  "nombre": "Tomás",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "t.gutierrez@urosario.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": false,
+   "zona_principal": "Suba",
+   "placas": [
+    "ABC019"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 50,
+   "suma_calificaciones": 176,
+   "promedio": 3.52,
+   "respondidas": 41,
+   "eliminadas": 3
+  }
+ },
+ {
+  "_id": "1000000020",
+  "nombre": "Lucía",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad Nacional",
+  "programa": "Diseño Gráfico",
+  "correo_institucional": "l.fernandez@unal.edu.co",
+  "roles": [
+   "conductor"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "conductor": {
+   "activo": true,
+   "zona_principal": "Teusaquillo",
+   "placas": [
+    "ABC020"
+   ]
+  },
+  "resumen_conductor": {
+   "total_resenas": 62,
+   "suma_calificaciones": 276,
+   "promedio": 4.45,
+   "respondidas": 33,
+   "eliminadas": 2
+  }
+ },
+ {
+  "_id": "2000000001",
+  "nombre": "Pasajero",
+  "apellido": "Uno",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería",
+  "correo_institucional": "p1@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 37,
+   "promedio": 4.11,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000002",
+  "nombre": "Pasajero",
+  "apellido": "Dos",
+  "universidad": "Universidad Javeriana",
+  "programa": "Medicina",
+  "correo_institucional": "p2@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 36,
+   "promedio": 4.0,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000003",
+  "nombre": "Pasajero",
+  "apellido": "Tres",
+  "universidad": "Universidad de los Andes",
+  "programa": "Derecho",
+  "correo_institucional": "p3@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 37,
+   "promedio": 4.11,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000004",
+  "nombre": "Pasajero",
+  "apellido": "Cuatro",
+  "universidad": "Universidad del Rosario",
+  "programa": "Economía",
+  "correo_institucional": "p4@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 29,
+   "promedio": 4.14,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000005",
+  "nombre": "Pasajero",
+  "apellido": "Cinco",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Diseño",
+  "correo_institucional": "p5@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 32,
+   "promedio": 4.0,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000006",
+  "nombre": "Pasajero",
+  "apellido": "Seis",
+  "universidad": "Universidad Nacional",
+  "programa": "Arquitectura",
+  "correo_institucional": "p6@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 33,
+   "promedio": 4.71,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000007",
+  "nombre": "Pasajero",
+  "apellido": "Siete",
+  "universidad": "Universidad Javeriana",
+  "programa": "Psicología",
+  "correo_institucional": "p7@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 43,
+   "promedio": 4.3,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000008",
+  "nombre": "Pasajero",
+  "apellido": "Ocho",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería",
+  "correo_institucional": "p8@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 47,
+   "promedio": 3.92,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000009",
+  "nombre": "Pasajero",
+  "apellido": "Nueve",
+  "universidad": "Universidad del Rosario",
+  "programa": "Administración",
+  "correo_institucional": "p9@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 31,
+   "promedio": 3.88,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000010",
+  "nombre": "Pasajero",
+  "apellido": "Diez",
+  "universidad": "Universidad Nacional",
+  "programa": "Biología",
+  "correo_institucional": "p10@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 39,
+   "promedio": 3.9,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000011",
+  "nombre": "Pasajero",
+  "apellido": "Once",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería",
+  "correo_institucional": "p11@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 27,
+   "promedio": 3.86,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000012",
+  "nombre": "Pasajero",
+  "apellido": "Doce",
+  "universidad": "Universidad Javeriana",
+  "programa": "Medicina",
+  "correo_institucional": "p12@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000013",
+  "nombre": "Pasajero",
+  "apellido": "Trece",
+  "universidad": "Universidad de los Andes",
+  "programa": "Derecho",
+  "correo_institucional": "p13@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 14,
+   "suma_calificaciones": 54,
+   "promedio": 3.86,
+   "resenas_escritas": 15
+  }
+ },
+ {
+  "_id": "2000000014",
+  "nombre": "Pasajero",
+  "apellido": "Catorce",
+  "universidad": "Universidad del Rosario",
+  "programa": "Economía",
+  "correo_institucional": "p14@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000015",
+  "nombre": "Pasajero",
+  "apellido": "Quince",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Diseño",
+  "correo_institucional": "p15@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 3,
+   "suma_calificaciones": 12,
+   "promedio": 4.0,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000016",
+  "nombre": "Alejandro",
+  "apellido": "Vargas Torres",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Mecánica",
+  "correo_institucional": "p16@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000017",
+  "nombre": "Isabella",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad Javeriana",
+  "programa": "Odontología",
+  "correo_institucional": "p17@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000018",
+  "nombre": "Felipe",
+  "apellido": "Castro Marín",
+  "universidad": "Universidad de los Andes",
+  "programa": "Física",
+  "correo_institucional": "p18@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 13,
+   "suma_calificaciones": 50,
+   "promedio": 3.85,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000019",
+  "nombre": "Gabriela",
+  "apellido": "Suárez Ruiz",
+  "universidad": "Universidad del Rosario",
+  "programa": "Periodismo",
+  "correo_institucional": "p19@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 23,
+   "promedio": 4.6,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000020",
+  "nombre": "Tomás",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Gastronomía",
+  "correo_institucional": "p20@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000021",
+  "nombre": "Camila",
+  "apellido": "Jiménez Morantes",
+  "universidad": "Pontificia Universidad Javeriana",
+  "programa": "Sistemas",
+  "correo_institucional": "p21@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 13,
+   "suma_calificaciones": 53,
+   "promedio": 4.08,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000022",
+  "nombre": "Esteban",
+  "apellido": "Pineda Silva",
+  "universidad": "Universidad Nacional",
+  "programa": "Química",
+  "correo_institucional": "p22@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000023",
+  "nombre": "Mariana",
+  "apellido": "Ortiz Herrera",
+  "universidad": "Universidad de los Andes",
+  "programa": "Artes",
+  "correo_institucional": "p23@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 41,
+   "promedio": 4.56,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000024",
+  "nombre": "Santiago",
+  "apellido": "Londoño Mejía",
+  "universidad": "Universidad del Rosario",
+  "programa": "Relaciones Internacionales",
+  "correo_institucional": "p24@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 14,
+   "suma_calificaciones": 56,
+   "promedio": 4.0,
+   "resenas_escritas": 17
+  }
+ },
+ {
+  "_id": "2000000025",
+  "nombre": "Daniela",
+  "apellido": "Rojas Morales",
+  "universidad": "Universidad El Bosque",
+  "programa": "Enfermería",
+  "correo_institucional": "p25@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 24,
+   "promedio": 3.43,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000026",
+  "nombre": "Nicolás",
+  "apellido": "Hernández Gil",
+  "universidad": "Universidad Nacional",
+  "programa": "Sociología",
+  "correo_institucional": "p26@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 28,
+   "promedio": 4.0,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000027",
+  "nombre": "Sara",
+  "apellido": "Vargas Duarte",
+  "universidad": "Universidad Javeriana",
+  "programa": "Nutrición",
+  "correo_institucional": "p27@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 47,
+   "promedio": 4.27,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000028",
+  "nombre": "David",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Matemáticas",
+  "correo_institucional": "p28@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 24,
+   "promedio": 4.0,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000029",
+  "nombre": "Paula",
+  "apellido": "Ríos Cárdenas",
+  "universidad": "Universidad del Rosario",
+  "programa": "Filosofía",
+  "correo_institucional": "p29@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 34,
+   "promedio": 4.25,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000030",
+  "nombre": "Lucía",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Medicina",
+  "correo_institucional": "p30@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 26,
+   "promedio": 3.71,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000031",
+  "nombre": "Mateo",
+  "apellido": "López Restrepo",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Agronómica",
+  "correo_institucional": "p31@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 35,
+   "promedio": 4.38,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000032",
+  "nombre": "Valeria",
+  "apellido": "Gómez Castro",
+  "universidad": "Universidad Javeriana",
+  "programa": "Arquitectura",
+  "correo_institucional": "p32@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 22,
+   "promedio": 4.4,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000033",
+  "nombre": "Carlos",
+  "apellido": "Pérez Gómez",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Química",
+  "correo_institucional": "p33@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 43,
+   "promedio": 3.91,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000034",
+  "nombre": "Luisa",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad del Rosario",
+  "programa": "Derecho",
+  "correo_institucional": "p34@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 20,
+   "promedio": 4.0,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000035",
+  "nombre": "Juan",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad El Bosque",
+  "programa": "Odontología",
+  "correo_institucional": "p35@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 39,
+   "promedio": 4.33,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000036",
+  "nombre": "Sofía",
+  "apellido": "Navarro Ríos",
+  "universidad": "Universidad Nacional",
+  "programa": "Geología",
+  "correo_institucional": "p36@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 37,
+   "promedio": 4.11,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000037",
+  "nombre": "Daniel",
+  "apellido": "Pérez Duarte",
+  "universidad": "Universidad Javeriana",
+  "programa": "Comunicación",
+  "correo_institucional": "p37@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 19,
+   "promedio": 3.8,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000038",
+  "nombre": "Valentina",
+  "apellido": "Ortiz Mejía",
+  "universidad": "Universidad de los Andes",
+  "programa": "Diseño Industrial",
+  "correo_institucional": "p38@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 29,
+   "promedio": 4.83,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000039",
+  "nombre": "Andrés",
+  "apellido": "Jiménez Acosta",
+  "universidad": "Universidad del Rosario",
+  "programa": "Administración",
+  "correo_institucional": "p39@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000040",
+  "nombre": "Camila",
+  "apellido": "Ríos Vargas",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Psicología",
+  "correo_institucional": "p40@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 14,
+   "suma_calificaciones": 59,
+   "promedio": 4.21,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000041",
+  "nombre": "Samuel",
+  "apellido": "Fernández Gil",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Electrónica",
+  "correo_institucional": "p41@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 30,
+   "promedio": 4.29,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000042",
+  "nombre": "Lucía",
+  "apellido": "Gómez León",
+  "universidad": "Universidad Javeriana",
+  "programa": "Licenciatura",
+  "correo_institucional": "p42@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 9,
+   "promedio": 4.5,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000043",
+  "nombre": "David",
+  "apellido": "Torres Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Música",
+  "correo_institucional": "p43@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 24,
+   "promedio": 4.0,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000044",
+  "nombre": "Sara",
+  "apellido": "Martínez Silva",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "p44@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 27,
+   "promedio": 3.86,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000045",
+  "nombre": "Nicolás",
+  "apellido": "López Castro",
+  "universidad": "Universidad El Bosque",
+  "programa": "Medicina",
+  "correo_institucional": "p45@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 38,
+   "promedio": 4.22,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000046",
+  "nombre": "Paula",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad Nacional",
+  "programa": "Antropología",
+  "correo_institucional": "p46@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 3,
+   "suma_calificaciones": 13,
+   "promedio": 4.33,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000047",
+  "nombre": "Tomás",
+  "apellido": "López Restrepo",
+  "universidad": "Universidad Javeriana",
+  "programa": "Artes Visuales",
+  "correo_institucional": "p47@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 13,
+   "suma_calificaciones": 50,
+   "promedio": 3.85,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000048",
+  "nombre": "Lucía",
+  "apellido": "Gómez Castro",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Ambiental",
+  "correo_institucional": "p48@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 39,
+   "promedio": 4.33,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000049",
+  "nombre": "Mateo",
+  "apellido": "Pérez Gómez",
+  "universidad": "Universidad del Rosario",
+  "programa": "Sociología",
+  "correo_institucional": "p49@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 28,
+   "promedio": 4.0,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000050",
+  "nombre": "Valeria",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Educación",
+  "correo_institucional": "p50@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 13,
+   "suma_calificaciones": 55,
+   "promedio": 4.23,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000051",
+  "nombre": "Carlos",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad El Bosque",
+  "programa": "Psicología",
+  "correo_institucional": "p51@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 25,
+   "promedio": 5.0,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000052",
+  "nombre": "Luisa",
+  "apellido": "Navarro Ríos",
+  "universidad": "Universidad Nacional",
+  "programa": "Farmacia",
+  "correo_institucional": "p52@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 15,
+   "suma_calificaciones": 61,
+   "promedio": 4.07,
+   "resenas_escritas": 16
+  }
+ },
+ {
+  "_id": "2000000053",
+  "nombre": "Juan",
+  "apellido": "Pérez Duarte",
+  "universidad": "Universidad Javeriana",
+  "programa": "Derecho",
+  "correo_institucional": "p53@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 47,
+   "promedio": 4.27,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000054",
+  "nombre": "Sofía",
+  "apellido": "Ortiz Mejía",
+  "universidad": "Universidad de los Andes",
+  "programa": "Economía",
+  "correo_institucional": "p54@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 45,
+   "promedio": 4.09,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000055",
+  "nombre": "Daniel",
+  "apellido": "Jiménez Acosta",
+  "universidad": "Universidad del Rosario",
+  "programa": "Filosofía",
+  "correo_institucional": "p55@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 46,
+   "promedio": 4.18,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000056",
+  "nombre": "Valentina",
+  "apellido": "Ríos Vargas",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Comunicación",
+  "correo_institucional": "p56@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 28,
+   "promedio": 4.0,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000057",
+  "nombre": "Andrés",
+  "apellido": "Fernández Gil",
+  "universidad": "Universidad Nacional",
+  "programa": "Estadística",
+  "correo_institucional": "p57@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 20,
+   "promedio": 4.0,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000058",
+  "nombre": "Camila",
+  "apellido": "Gómez León",
+  "universidad": "Universidad Javeriana",
+  "programa": "Ingeniería Industrial",
+  "correo_institucional": "p58@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 31,
+   "promedio": 3.88,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000059",
+  "nombre": "Samuel",
+  "apellido": "Torres Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Administración",
+  "correo_institucional": "p59@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 9,
+   "promedio": 4.5,
+   "resenas_escritas": 3
+  }
+ },
+ {
+  "_id": "2000000060",
+  "nombre": "Lucía",
+  "apellido": "Martínez Silva",
+  "universidad": "Universidad del Rosario",
+  "programa": "Derecho",
+  "correo_institucional": "p60@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 36,
+   "promedio": 4.5,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000061",
+  "nombre": "David",
+  "apellido": "López Castro",
+  "universidad": "Universidad El Bosque",
+  "programa": "Bioingeniería",
+  "correo_institucional": "p61@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 16,
+   "suma_calificaciones": 64,
+   "promedio": 4.0,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000062",
+  "nombre": "Sara",
+  "apellido": "Vargas Torres",
+  "universidad": "Universidad Nacional",
+  "programa": "Diseño Gráfico",
+  "correo_institucional": "p62@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 41,
+   "promedio": 4.56,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000063",
+  "nombre": "Nicolás",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad Javeriana",
+  "programa": "Arquitectura",
+  "correo_institucional": "p63@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 36,
+   "promedio": 4.0,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000064",
+  "nombre": "Paula",
+  "apellido": "Castro Marín",
+  "universidad": "Universidad de los Andes",
+  "programa": "Literatura",
+  "correo_institucional": "p64@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 55,
+   "promedio": 4.58,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000065",
+  "nombre": "Tomás",
+  "apellido": "Suárez Ruiz",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "p65@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 42,
+   "promedio": 4.2,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000066",
+  "nombre": "Lucía",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Medicina",
+  "correo_institucional": "p66@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000067",
+  "nombre": "Mateo",
+  "apellido": "Jiménez Morantes",
+  "universidad": "Pontificia Universidad Javeriana",
+  "programa": "Sistemas",
+  "correo_institucional": "p67@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000068",
+  "nombre": "Valeria",
+  "apellido": "Pineda Silva",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Mecatrónica",
+  "correo_institucional": "p68@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 15,
+   "suma_calificaciones": 61,
+   "promedio": 4.07,
+   "resenas_escritas": 17
+  }
+ },
+ {
+  "_id": "2000000069",
+  "nombre": "Carlos",
+  "apellido": "Ortiz Herrera",
+  "universidad": "Universidad de los Andes",
+  "programa": "Música",
+  "correo_institucional": "p69@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000070",
+  "nombre": "Luisa",
+  "apellido": "Londoño Mejía",
+  "universidad": "Universidad del Rosario",
+  "programa": "Relaciones Internacionales",
+  "correo_institucional": "p70@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 18,
+   "promedio": 3.6,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000071",
+  "nombre": "Juan",
+  "apellido": "Rojas Morales",
+  "universidad": "Universidad El Bosque",
+  "programa": "Odontología",
+  "correo_institucional": "p71@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000072",
+  "nombre": "Sofía",
+  "apellido": "Hernández Gil",
+  "universidad": "Universidad Nacional",
+  "programa": "Trabajo Social",
+  "correo_institucional": "p72@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 30,
+   "promedio": 4.29,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000073",
+  "nombre": "Daniel",
+  "apellido": "Vargas Duarte",
+  "universidad": "Universidad Javeriana",
+  "programa": "Psicología",
+  "correo_institucional": "p73@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 46,
+   "promedio": 4.18,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000074",
+  "nombre": "Valentina",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Civil",
+  "correo_institucional": "p74@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 35,
+   "promedio": 3.89,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000075",
+  "nombre": "Andrés",
+  "apellido": "Ríos Cárdenas",
+  "universidad": "Universidad del Rosario",
+  "programa": "Administración",
+  "correo_institucional": "p75@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 8,
+   "promedio": 4.0,
+   "resenas_escritas": 1
+  }
+ },
+ {
+  "_id": "2000000076",
+  "nombre": "Mateo",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Química",
+  "correo_institucional": "p76@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000077",
+  "nombre": "Lucía",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad Javeriana",
+  "programa": "Medicina",
+  "correo_institucional": "p77@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 45,
+   "promedio": 3.75,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000078",
+  "nombre": "Santiago",
+  "apellido": "López Restrepo",
+  "universidad": "Universidad de los Andes",
+  "programa": "Sistemas",
+  "correo_institucional": "p78@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 34,
+   "promedio": 4.25,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000079",
+  "nombre": "Mariana",
+  "apellido": "Gómez Castro",
+  "universidad": "Universidad del Rosario",
+  "programa": "Derecho",
+  "correo_institucional": "p79@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 32,
+   "promedio": 4.57,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000080",
+  "nombre": "Felipe",
+  "apellido": "Pérez Gómez",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Administración",
+  "correo_institucional": "p80@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 23,
+   "promedio": 4.6,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000081",
+  "nombre": "Isabella",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad El Bosque",
+  "programa": "Odontología",
+  "correo_institucional": "p81@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 44,
+   "promedio": 4.0,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000082",
+  "nombre": "Esteban",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad Nacional",
+  "programa": "Biología",
+  "correo_institucional": "p82@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 34,
+   "promedio": 4.25,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000083",
+  "nombre": "Gabriela",
+  "apellido": "Navarro Ríos",
+  "universidad": "Universidad Javeriana",
+  "programa": "Psicología",
+  "correo_institucional": "p83@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 40,
+   "promedio": 4.44,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000084",
+  "nombre": "Nicolás",
+  "apellido": "Pérez Duarte",
+  "universidad": "Universidad de los Andes",
+  "programa": "Economía",
+  "correo_institucional": "p84@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000085",
+  "nombre": "Sara",
+  "apellido": "Ortiz Mejía",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "p85@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 29,
+   "promedio": 4.14,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000086",
+  "nombre": "David",
+  "apellido": "Jiménez Acosta",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Comunicación",
+  "correo_institucional": "p86@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 29,
+   "promedio": 4.14,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000087",
+  "nombre": "Paula",
+  "apellido": "Ríos Vargas",
+  "universidad": "Universidad Nacional",
+  "programa": "Arquitectura",
+  "correo_institucional": "p87@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 40,
+   "promedio": 4.44,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000088",
+  "nombre": "Tomás",
+  "apellido": "Fernández Gil",
+  "universidad": "Universidad Javeriana",
+  "programa": "Ingeniería Civil",
+  "correo_institucional": "p88@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 4,
+   "suma_calificaciones": 14,
+   "promedio": 3.5,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000089",
+  "nombre": "Lucía",
+  "apellido": "Gómez León",
+  "universidad": "Universidad de los Andes",
+  "programa": "Diseño",
+  "correo_institucional": "p89@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 46,
+   "promedio": 4.18,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000090",
+  "nombre": "Mateo",
+  "apellido": "Torres Parra",
+  "universidad": "Universidad del Rosario",
+  "programa": "Sociología",
+  "correo_institucional": "p90@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 40,
+   "promedio": 4.44,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000091",
+  "nombre": "Valeria",
+  "apellido": "Martínez Silva",
+  "universidad": "Universidad El Bosque",
+  "programa": "Enfermería",
+  "correo_institucional": "p91@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 22,
+   "promedio": 4.4,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000092",
+  "nombre": "Carlos",
+  "apellido": "López Castro",
+  "universidad": "Universidad Nacional",
+  "programa": "Matemáticas",
+  "correo_institucional": "p92@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 35,
+   "promedio": 4.38,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000093",
+  "nombre": "Luisa",
+  "apellido": "Vargas Torres",
+  "universidad": "Universidad Javeriana",
+  "programa": "Nutrición",
+  "correo_institucional": "p93@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 40,
+   "promedio": 4.44,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000094",
+  "nombre": "Juan",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad de los Andes",
+  "programa": "Física",
+  "correo_institucional": "p94@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 30,
+   "promedio": 4.29,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000095",
+  "nombre": "Sofía",
+  "apellido": "Castro Marín",
+  "universidad": "Universidad del Rosario",
+  "programa": "Jurisprudencia",
+  "correo_institucional": "p95@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 4,
+   "suma_calificaciones": 19,
+   "promedio": 4.75,
+   "resenas_escritas": 2
+  }
+ },
+ {
+  "_id": "2000000096",
+  "nombre": "Daniel",
+  "apellido": "Suárez Ruiz",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Gastronomía",
+  "correo_institucional": "p96@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 33,
+   "promedio": 4.12,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000097",
+  "nombre": "Valentina",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad Nacional",
+  "programa": "Geología",
+  "correo_institucional": "p97@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000098",
+  "nombre": "Andrés",
+  "apellido": "Jiménez Morantes",
+  "universidad": "Universidad Javeriana",
+  "programa": "Sistemas",
+  "correo_institucional": "p98@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 35,
+   "promedio": 4.38,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000099",
+  "nombre": "Camila",
+  "apellido": "Pineda Silva",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Mecánica",
+  "correo_institucional": "p99@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 29,
+   "promedio": 4.83,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000100",
+  "nombre": "Samuel",
+  "apellido": "Ortiz Herrera",
+  "universidad": "Universidad del Rosario",
+  "programa": "Economía",
+  "correo_institucional": "p100@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000101",
+  "nombre": "Lucía",
+  "apellido": "Londoño Mejía",
+  "universidad": "Universidad El Bosque",
+  "programa": "Instrumentación",
+  "correo_institucional": "p101@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 25,
+   "promedio": 4.17,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000102",
+  "nombre": "David",
+  "apellido": "Rojas Morales",
+  "universidad": "Universidad Nacional",
+  "programa": "Química",
+  "correo_institucional": "p102@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 28,
+   "promedio": 4.0,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000103",
+  "nombre": "Sara",
+  "apellido": "Hernández Gil",
+  "universidad": "Universidad Javeriana",
+  "programa": "Teología",
+  "correo_institucional": "p103@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000104",
+  "nombre": "Nicolás",
+  "apellido": "Vargas Duarte",
+  "universidad": "Universidad de los Andes",
+  "programa": "Música",
+  "correo_institucional": "p104@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 29,
+   "promedio": 4.14,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000105",
+  "nombre": "Paula",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "p105@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 45,
+   "promedio": 4.09,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000106",
+  "nombre": "Tomás",
+  "apellido": "Ríos Cárdenas",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Mecánica",
+  "correo_institucional": "p106@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 4,
+   "suma_calificaciones": 17,
+   "promedio": 4.25,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000107",
+  "nombre": "Lucía",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad Javeriana",
+  "programa": "Odontología",
+  "correo_institucional": "p107@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 32,
+   "promedio": 4.57,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000108",
+  "nombre": "Mateo",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad de los Andes",
+  "programa": "Física",
+  "correo_institucional": "p108@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 32,
+   "promedio": 3.56,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000109",
+  "nombre": "Valeria",
+  "apellido": "López Restrepo",
+  "universidad": "Universidad del Rosario",
+  "programa": "Periodismo",
+  "correo_institucional": "p109@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 48,
+   "promedio": 4.0,
+   "resenas_escritas": 14
+  }
+ },
+ {
+  "_id": "2000000110",
+  "nombre": "Carlos",
+  "apellido": "Gómez Castro",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Gastronomía",
+  "correo_institucional": "p110@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 36,
+   "promedio": 4.5,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000111",
+  "nombre": "Luisa",
+  "apellido": "Pérez Gómez",
+  "universidad": "Pontificia Universidad Javeriana",
+  "programa": "Sistemas",
+  "correo_institucional": "p111@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 46,
+   "promedio": 4.18,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000112",
+  "nombre": "Juan",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad Nacional",
+  "programa": "Química",
+  "correo_institucional": "p112@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 39,
+   "promedio": 3.9,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000113",
+  "nombre": "Sofía",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad de los Andes",
+  "programa": "Artes",
+  "correo_institucional": "p113@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000114",
+  "nombre": "Daniel",
+  "apellido": "Navarro Ríos",
+  "universidad": "Universidad del Rosario",
+  "programa": "Relaciones Internacionales",
+  "correo_institucional": "p114@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 37,
+   "promedio": 4.62,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000115",
+  "nombre": "Valentina",
+  "apellido": "Pérez Duarte",
+  "universidad": "Universidad El Bosque",
+  "programa": "Enfermería",
+  "correo_institucional": "p115@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 28,
+   "promedio": 4.67,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000116",
+  "nombre": "Andrés",
+  "apellido": "Ortiz Mejía",
+  "universidad": "Universidad Nacional",
+  "programa": "Sociología",
+  "correo_institucional": "p116@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 23,
+   "promedio": 3.83,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000117",
+  "nombre": "Camila",
+  "apellido": "Jiménez Acosta",
+  "universidad": "Universidad Javeriana",
+  "programa": "Nutrición",
+  "correo_institucional": "p117@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 26,
+   "promedio": 4.33,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000118",
+  "nombre": "Samuel",
+  "apellido": "Ríos Vargas",
+  "universidad": "Universidad de los Andes",
+  "programa": "Matemáticas",
+  "correo_institucional": "p118@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 32,
+   "promedio": 4.0,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000119",
+  "nombre": "Lucía",
+  "apellido": "Fernández Gil",
+  "universidad": "Universidad del Rosario",
+  "programa": "Filosofía",
+  "correo_institucional": "p119@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 34,
+   "promedio": 4.25,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000120",
+  "nombre": "David",
+  "apellido": "Gómez León",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Medicina",
+  "correo_institucional": "p120@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 8,
+   "promedio": 4.0,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000121",
+  "nombre": "Sara",
+  "apellido": "Torres Parra",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Agronómica",
+  "correo_institucional": "p121@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 48,
+   "promedio": 4.0,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000122",
+  "nombre": "Nicolás",
+  "apellido": "Martínez Silva",
+  "universidad": "Universidad Javeriana",
+  "programa": "Arquitectura",
+  "correo_institucional": "p122@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 37,
+   "promedio": 4.11,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000123",
+  "nombre": "Paula",
+  "apellido": "López Castro",
+  "universidad": "Universidad de los Andes",
+  "programa": "Ingeniería Química",
+  "correo_institucional": "p123@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 7,
+   "promedio": 3.5,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000124",
+  "nombre": "Tomás",
+  "apellido": "Vargas Torres",
+  "universidad": "Universidad del Rosario",
+  "programa": "Derecho",
+  "correo_institucional": "p124@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 45,
+   "promedio": 4.09,
+   "resenas_escritas": 10
+  }
+ },
+ {
+  "_id": "2000000125",
+  "nombre": "Lucía",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad El Bosque",
+  "programa": "Odontología",
+  "correo_institucional": "p125@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 40,
+   "promedio": 4.0,
+   "resenas_escritas": 12
+  }
+ },
+ {
+  "_id": "2000000126",
+  "nombre": "Mateo",
+  "apellido": "Castro Marín",
+  "universidad": "Universidad Nacional",
+  "programa": "Geología",
+  "correo_institucional": "p126@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 48,
+   "promedio": 4.0,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000127",
+  "nombre": "Valeria",
+  "apellido": "Suárez Ruiz",
+  "universidad": "Universidad Javeriana",
+  "programa": "Comunicación",
+  "correo_institucional": "p127@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 27,
+   "promedio": 3.86,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000128",
+  "nombre": "Carlos",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad de los Andes",
+  "programa": "Diseño Industrial",
+  "correo_institucional": "p128@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 4
+  }
+ },
+ {
+  "_id": "2000000129",
+  "nombre": "Luisa",
+  "apellido": "Jiménez Morantes",
+  "universidad": "Universidad del Rosario",
+  "programa": "Administración",
+  "correo_institucional": "p129@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 23,
+   "promedio": 3.83,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000130",
+  "nombre": "Juan",
+  "apellido": "Pineda Silva",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Psicología",
+  "correo_institucional": "p130@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 23,
+   "promedio": 4.6,
+   "resenas_escritas": 9
+  }
+ },
+ {
+  "_id": "2000000131",
+  "nombre": "Sofía",
+  "apellido": "Ortiz Herrera",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Electrónica",
+  "correo_institucional": "p131@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 39,
+   "promedio": 3.9,
+   "resenas_escritas": 11
+  }
+ },
+ {
+  "_id": "2000000132",
+  "nombre": "Daniel",
+  "apellido": "Londoño Mejía",
+  "universidad": "Universidad Javeriana",
+  "programa": "Licenciatura",
+  "correo_institucional": "p132@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 35,
+   "promedio": 4.38,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000133",
+  "nombre": "Valentina",
+  "apellido": "Rojas Morales",
+  "universidad": "Universidad de los Andes",
+  "programa": "Música",
+  "correo_institucional": "p133@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 22,
+   "promedio": 3.67,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000134",
+  "nombre": "Andrés",
+  "apellido": "Hernández Gil",
+  "universidad": "Universidad del Rosario",
+  "programa": "Finanzas",
+  "correo_institucional": "p134@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 34,
+   "promedio": 4.25,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000135",
+  "nombre": "Camila",
+  "apellido": "Vargas Duarte",
+  "universidad": "Universidad El Bosque",
+  "programa": "Medicina",
+  "correo_institucional": "p135@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 28,
+   "promedio": 3.5,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000136",
+  "nombre": "Samuel",
+  "apellido": "Mendoza Parra",
+  "universidad": "Universidad Nacional",
+  "programa": "Ingeniería Mecánica",
+  "correo_institucional": "p136@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 7,
+   "suma_calificaciones": 32,
+   "promedio": 4.57,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000137",
+  "nombre": "Lucía",
+  "apellido": "Ríos Cárdenas",
+  "universidad": "Universidad Javeriana",
+  "programa": "Odontología",
+  "correo_institucional": "p137@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 2,
+   "suma_calificaciones": 7,
+   "promedio": 3.5,
+   "resenas_escritas": 2
+  }
+ },
+ {
+  "_id": "2000000138",
+  "nombre": "David",
+  "apellido": "Gutiérrez León",
+  "universidad": "Universidad de los Andes",
+  "programa": "Física",
+  "correo_institucional": "p138@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 26,
+   "promedio": 4.33,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000139",
+  "nombre": "Sara",
+  "apellido": "Fernández Acosta",
+  "universidad": "Universidad del Rosario",
+  "programa": "Periodismo",
+  "correo_institucional": "p139@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 11,
+   "suma_calificaciones": 43,
+   "promedio": 3.91,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000140",
+  "nombre": "Nicolás",
+  "apellido": "López Restrepo",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Gastronomía",
+  "correo_institucional": "p140@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 13,
+   "suma_calificaciones": 53,
+   "promedio": 4.08,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000141",
+  "nombre": "Paula",
+  "apellido": "Gómez Castro",
+  "universidad": "Pontificia Universidad Javeriana",
+  "programa": "Sistemas",
+  "correo_institucional": "p141@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 8,
+   "suma_calificaciones": 35,
+   "promedio": 4.38,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000142",
+  "nombre": "Tomás",
+  "apellido": "Pérez Gómez",
+  "universidad": "Universidad Nacional",
+  "programa": "Química",
+  "correo_institucional": "p142@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 36,
+   "promedio": 4.0,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000143",
+  "nombre": "Lucía",
+  "apellido": "Martínez Ruiz",
+  "universidad": "Universidad de los Andes",
+  "programa": "Artes",
+  "correo_institucional": "p143@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 17,
+   "promedio": 3.4,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000144",
+  "nombre": "Mateo",
+  "apellido": "Ramírez Castro",
+  "universidad": "Universidad del Rosario",
+  "programa": "Relaciones Internacionales",
+  "correo_institucional": "p144@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 9,
+   "suma_calificaciones": 40,
+   "promedio": 4.44,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000145",
+  "nombre": "Valeria",
+  "apellido": "Navarro Ríos",
+  "universidad": "Universidad El Bosque",
+  "programa": "Enfermería",
+  "correo_institucional": "p145@unbosque.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 10,
+   "suma_calificaciones": 41,
+   "promedio": 4.1,
+   "resenas_escritas": 7
+  }
+ },
+ {
+  "_id": "2000000146",
+  "nombre": "Carlos",
+  "apellido": "Pérez Duarte",
+  "universidad": "Universidad Nacional",
+  "programa": "Sociología",
+  "correo_institucional": "p146@unal.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 21,
+   "promedio": 4.2,
+   "resenas_escritas": 6
+  }
+ },
+ {
+  "_id": "2000000147",
+  "nombre": "Luisa",
+  "apellido": "Ortiz Mejía",
+  "universidad": "Universidad Javeriana",
+  "programa": "Nutrición",
+  "correo_institucional": "p147@javeriana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 6,
+   "suma_calificaciones": 26,
+   "promedio": 4.33,
+   "resenas_escritas": 8
+  }
+ },
+ {
+  "_id": "2000000148",
+  "nombre": "Juan",
+  "apellido": "Jiménez Acosta",
+  "universidad": "Universidad de los Andes",
+  "programa": "Matemáticas",
+  "correo_institucional": "p148@uniandes.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 46,
+   "promedio": 3.83,
+   "resenas_escritas": 13
+  }
+ },
+ {
+  "_id": "2000000149",
+  "nombre": "Sofía",
+  "apellido": "Ríos Vargas",
+  "universidad": "Universidad del Rosario",
+  "programa": "Filosofía",
+  "correo_institucional": "p149@urosario.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 5,
+   "suma_calificaciones": 20,
+   "promedio": 4.0,
+   "resenas_escritas": 5
+  }
+ },
+ {
+  "_id": "2000000150",
+  "nombre": "Daniel",
+  "apellido": "Fernández Gil",
+  "universidad": "Universidad de La Sabana",
+  "programa": "Medicina",
+  "correo_institucional": "p150@unisabana.edu.co",
+  "roles": [
+   "pasajero"
+  ],
+  "fecha_actualizacion": {
+   "$date": "2026-12-01T00:00:00Z"
+  },
+  "resumen_pasajero": {
+   "total_calificaciones": 12,
+   "suma_calificaciones": 49,
+   "promedio": 4.08,
+   "resenas_escritas": 13
+  }
+ }
+]

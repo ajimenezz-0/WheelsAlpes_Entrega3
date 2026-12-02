@@ -1,0 +1,21 @@
+{
+  "resenas": [
+    { "key": { "id_viaje": 1, "pasajero.documento": 1 }, "name": "ux_resena_viaje_pasajero", "unique": true },
+    { "key": { "conductor.documento": 1, "estado": 1, "fecha_creacion": -1 }, "name": "ix_resena_conductor_fecha" },
+    { "key": { "conductor.documento": 1, "estado": 1, "votos_utiles": -1 }, "name": "ix_resena_conductor_utilidad" },
+    { "key": { "pasajero.documento": 1, "fecha_creacion": -1 }, "name": "ix_resena_pasajero_fecha" },
+    { "key": { "fecha_creacion": 1, "zona_origen": 1 }, "name": "ix_resena_fecha_zona" }
+  ],
+  "calificaciones_pasajero": [
+    { "key": { "id_viaje": 1, "pasajero.documento": 1 }, "name": "ux_calif_viaje_pasajero", "unique": true },
+    { "key": { "pasajero.documento": 1, "fecha_creacion": -1 }, "name": "ix_calif_pasajero_fecha" }
+  ],
+  "recorridos": [
+    { "key": { "conductor.documento": 1, "fecha": -1 }, "name": "ix_rec_conductor_fecha" },
+    { "key": { "pasajeros.documento": 1, "estado": 1 }, "name": "ix_rec_pasajero_estado" },
+    { "key": { "fecha": 1, "zona_origen": 1 }, "name": "ix_rec_fecha_zona" }
+  ],
+  "perfiles": [
+    { "key": { "universidad": 1, "roles": 1 }, "name": "ix_perfil_universidad_rol" }
+  ]
+}

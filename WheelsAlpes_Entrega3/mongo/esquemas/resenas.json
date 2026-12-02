@@ -1,0 +1,64 @@
+{
+  "$and": [
+    {
+      "$jsonSchema": {
+        "bsonType": "object",
+        "title": "Resena de pasajero a conductor (RF1-RF5, RF7-RF9)",
+        "required": ["_id", "id_viaje", "conductor", "pasajero", "zona_origen", "calificacion", "comentario", "fecha_creacion", "estado", "votos_utiles"],
+        "additionalProperties": false,
+        "properties": {
+          "_id": { "bsonType": "objectId" },
+          "id_viaje": { "bsonType": "string", "maxLength": 30 },
+          "conductor": {
+            "bsonType": "object",
+            "required": ["documento", "nombre", "universidad"],
+            "additionalProperties": false,
+            "properties": {
+              "documento": { "bsonType": "string", "maxLength": 20 },
+              "nombre": { "bsonType": "string", "maxLength": 201 },
+              "universidad": { "bsonType": "string", "maxLength": 100 }
+            }
+          },
+          "pasajero": {
+            "bsonType": "object",
+            "required": ["documento", "nombre"],
+            "additionalProperties": false,
+            "properties": {
+              "documento": { "bsonType": "string", "maxLength": 20 },
+              "nombre": { "bsonType": "string", "maxLength": 201 }
+            }
+          },
+          "zona_origen": { "bsonType": "string", "maxLength": 50 },
+          "calificacion": { "bsonType": "int", "minimum": 1, "maximum": 5, "description": "1 a 5 estrellas, entero" },
+          "comentario": { "bsonType": "string", "minLength": 1, "maxLength": 1000, "description": "texto libre obligatorio" },
+          "fecha_creacion": { "bsonType": "date" },
+          "fecha_edicion": { "bsonType": "date" },
+          "estado": { "enum": ["publicada", "eliminada", "destacada"] },
+          "eliminacion": {
+            "bsonType": "object",
+            "required": ["por", "fecha"],
+            "additionalProperties": false,
+            "properties": {
+              "por": { "enum": ["pasajero", "conductor"] },
+              "fecha": { "bsonType": "date" },
+              "motivo": { "bsonType": "string", "maxLength": 300 }
+            }
+          },
+          "respuesta": {
+            "bsonType": "object",
+            "required": ["texto", "fecha_creacion"],
+            "additionalProperties": false,
+            "properties": {
+              "texto": { "bsonType": "string", "minLength": 1, "maxLength": 1000 },
+              "fecha_creacion": { "bsonType": "date" },
+              "fecha_edicion": { "bsonType": "date" }
+            }
+          },
+          "votos_utiles": { "bsonType": "int", "minimum": 0 }
+        }
+      }
+    },
+    { "$or": [ { "estado": { "$ne": "eliminada" } }, { "eliminacion": { "$exists": true } } ] },
+    { "$or": [ { "estado": "eliminada" }, { "eliminacion": { "$exists": false } } ] }
+  ]
+}

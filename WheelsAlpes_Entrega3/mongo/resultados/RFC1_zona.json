@@ -1,0 +1,65 @@
+[
+  {
+    "nombre": "Camila Jiménez Morantes",
+    "total_resenas": 27,
+    "documento": "1000000010",
+    "calificacion_promedio": 4.59,
+    "viajes_completados": 13
+  },
+  {
+    "nombre": "Mariana Ortiz Herrera",
+    "total_resenas": 6,
+    "documento": "1000000008",
+    "calificacion_promedio": 4.5,
+    "viajes_completados": 2
+  },
+  {
+    "nombre": "Felipe Castro Marín",
+    "total_resenas": 3,
+    "documento": "1000000011",
+    "calificacion_promedio": 4.33,
+    "viajes_completados": 1
+  },
+  {
+    "nombre": "Esteban Pineda Silva",
+    "total_resenas": 4,
+    "documento": "1000000013",
+    "calificacion_promedio": 4.25,
+    "viajes_completados": 2
+  },
+  {
+    "nombre": "Luisa Fernanda Martínez Ruiz",
+    "total_resenas": 13,
+    "documento": "1000000002",
+    "calificacion_promedio": 4.23,
+    "viajes_completados": 7
+  },
+  {
+    "nombre": "Lucía Fernández Acosta",
+    "total_resenas": 5,
+    "documento": "1000000020",
+    "calificacion_promedio": 4.2,
+    "viajes_completados": 2
+  },
+  {
+    "nombre": "Paula Ríos Cárdenas",
+    "total_resenas": 17,
+    "documento": "1000000018",
+    "calificacion_promedio": 3.65,
+    "viajes_completados": 7
+  },
+  {
+    "nombre": "Alejandro Torres Vargas",
+    "total_resenas": 1,
+    "documento": "1000000005",
+    "calificacion_promedio": 3.0,
+    "viajes_completados": 1
+  },
+  {
+    "nombre": "Nicolás Hernández Gil",
+    "total_resenas": 3,
+    "documento": "1000000015",
+    "calificacion_promedio": 2.33,
+    "viajes_completados": 1
+  }
+]

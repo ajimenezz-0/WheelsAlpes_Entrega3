@@ -1,0 +1,26 @@
+== INSERTS invalidos en resenas (RF1) ==
+[OK rechazado] RF1 - calificacion fuera de rango (6 estrellas): code 121 Document failed validation
+[OK rechazado] RF1 - calificacion 0: code 121 Document failed validation
+[OK rechazado] RF1 - calificacion decimal (4.5): code 121 Document failed validation
+[OK rechazado] RF1 - sin comentario (obligatorio): code 121 Document failed validation
+[OK rechazado] RF1 - comentario vacio: code 121 Document failed validation
+[OK rechazado] RF1 - sin conductor: code 121 Document failed validation
+[OK rechazado] RF1 - estado no permitido: code 121 Document failed validation
+[OK rechazado] RF1 - estado eliminada sin marca de eliminacion: code 121 Document failed validation
+[OK rechazado] RF1 - fecha como texto: code 121 Document failed validation
+[OK rechazado] RF1 - campo no definido en el esquema: code 121 Document failed validation
+
+== Reseña duplicada para el mismo viaje y pasajero (RF1: no ha reseñado previamente) ==
+[OK rechazado] duplicado: code 11000 indice ux_resena_viaje_pasajero
+
+== UPDATES invalidos (RF2: editar texto y calificacion) ==
+[OK rechazado] RF2 - editar calificacion a 7: code 121 Document failed validation
+[OK rechazado] RF2 - editar comentario a vacio: code 121 Document failed validation
+[OK rechazado] RF2 - editar calificacion como texto: code 121 Document failed validation
+[OK rechazado] RF2 - borrar el comentario: code 121 Document failed validation
+
+== Calificacion de conductor a pasajero invalida (RF6) ==
+[OK rechazado] comentario de mas de 300 caracteres: code 121
+
+== Control: documento valido SI se inserta (y se borra) ==
+[OK insertado] 6b0eeee7ae5d5d7af1b55225

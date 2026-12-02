@@ -1,0 +1,51 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Perfil de reputacion de un estudiante (pasajero y/o conductor)",
+    "required": ["_id", "nombre", "apellido", "universidad", "roles", "fecha_actualizacion"],
+    "additionalProperties": false,
+    "properties": {
+      "_id": { "bsonType": "string", "maxLength": 20, "description": "documento_identidad de ESTUDIANTE en Oracle" },
+      "nombre": { "bsonType": "string", "minLength": 1, "maxLength": 100 },
+      "apellido": { "bsonType": "string", "minLength": 1, "maxLength": 100 },
+      "universidad": { "bsonType": "string", "minLength": 1, "maxLength": 100 },
+      "programa": { "bsonType": "string", "maxLength": 100 },
+      "correo_institucional": { "bsonType": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$" },
+      "roles": { "bsonType": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["pasajero", "conductor"] } },
+      "conductor": {
+        "bsonType": "object",
+        "required": ["activo", "zona_principal", "placas"],
+        "additionalProperties": false,
+        "properties": {
+          "activo": { "bsonType": "bool" },
+          "zona_principal": { "bsonType": "string", "maxLength": 50, "description": "localidad (zona tarifaria) donde mas inicia viajes" },
+          "placas": { "bsonType": "array", "items": { "bsonType": "string", "maxLength": 10 } }
+        }
+      },
+      "resumen_conductor": {
+        "bsonType": "object",
+        "required": ["total_resenas", "suma_calificaciones", "promedio", "respondidas", "eliminadas"],
+        "additionalProperties": false,
+        "properties": {
+          "total_resenas": { "bsonType": "int", "minimum": 0 },
+          "suma_calificaciones": { "bsonType": "int", "minimum": 0 },
+          "promedio": { "bsonType": ["double", "int"], "minimum": 0, "maximum": 5 },
+          "respondidas": { "bsonType": "int", "minimum": 0 },
+          "eliminadas": { "bsonType": "int", "minimum": 0 }
+        }
+      },
+      "resumen_pasajero": {
+        "bsonType": "object",
+        "required": ["total_calificaciones", "suma_calificaciones", "promedio", "resenas_escritas"],
+        "additionalProperties": false,
+        "properties": {
+          "total_calificaciones": { "bsonType": "int", "minimum": 0 },
+          "suma_calificaciones": { "bsonType": "int", "minimum": 0 },
+          "promedio": { "bsonType": ["double", "int"], "minimum": 0, "maximum": 5 },
+          "resenas_escritas": { "bsonType": "int", "minimum": 0 }
+        }
+      },
+      "fecha_actualizacion": { "bsonType": "date" }
+    }
+  }
+}

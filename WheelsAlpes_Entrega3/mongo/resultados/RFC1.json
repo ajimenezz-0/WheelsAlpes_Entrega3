@@ -1,0 +1,72 @@
+[
+  {
+    "nombre": "Isabella Morales Vega",
+    "total_resenas": 39,
+    "documento": "1000000012",
+    "calificacion_promedio": 4.74,
+    "viajes_completados": 19
+  },
+  {
+    "nombre": "Gabriela Suárez Ruiz",
+    "total_resenas": 36,
+    "documento": "1000000014",
+    "calificacion_promedio": 4.64,
+    "viajes_completados": 17
+  },
+  {
+    "nombre": "Felipe Castro Marín",
+    "total_resenas": 24,
+    "documento": "1000000011",
+    "calificacion_promedio": 4.62,
+    "viajes_completados": 14
+  },
+  {
+    "nombre": "Camila Jiménez Morantes",
+    "total_resenas": 32,
+    "documento": "1000000010",
+    "calificacion_promedio": 4.59,
+    "viajes_completados": 16
+  },
+  {
+    "nombre": "Santiago Londoño Mejía",
+    "total_resenas": 55,
+    "documento": "1000000007",
+    "calificacion_promedio": 4.55,
+    "viajes_completados": 22
+  },
+  {
+    "nombre": "Lucía Fernández Acosta",
+    "total_resenas": 35,
+    "documento": "1000000020",
+    "calificacion_promedio": 4.51,
+    "viajes_completados": 16
+  },
+  {
+    "nombre": "Mariana Ortiz Herrera",
+    "total_resenas": 35,
+    "documento": "1000000008",
+    "calificacion_promedio": 4.49,
+    "viajes_completados": 14
+  },
+  {
+    "nombre": "Sara Vargas Duarte",
+    "total_resenas": 30,
+    "documento": "1000000016",
+    "calificacion_promedio": 4.27,
+    "viajes_completados": 15
+  },
+  {
+    "nombre": "Luisa Fernanda Martínez Ruiz",
+    "total_resenas": 15,
+    "documento": "1000000002",
+    "calificacion_promedio": 4.27,
+    "viajes_completados": 8
+  },
+  {
+    "nombre": "Valeria Gómez Castro",
+    "total_resenas": 31,
+    "documento": "1000000004",
+    "calificacion_promedio": 4.26,
+    "viajes_completados": 16
+  }
+]

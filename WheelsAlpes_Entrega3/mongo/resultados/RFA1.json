@@ -1,0 +1,123 @@
+[
+  {
+    "indicadores": [
+      {
+        "total_recibidas": 68,
+        "eliminadas": 1,
+        "destacadas": 0,
+        "calificacion_promedio": 3.97,
+        "pct_respondidas": 30.9
+      }
+    ],
+    "evolucion": [
+      {
+        "resenas": 2,
+        "mes": "2025-01",
+        "promedio": 4.5
+      },
+      {
+        "resenas": 4,
+        "mes": "2025-03",
+        "promedio": 4.25
+      },
+      {
+        "resenas": 4,
+        "mes": "2025-04",
+        "promedio": 4.25
+      },
+      {
+        "resenas": 7,
+        "mes": "2025-05",
+        "promedio": 4.71
+      },
+      {
+        "resenas": 1,
+        "mes": "2025-06",
+        "promedio": 5.0
+      },
+      {
+        "resenas": 7,
+        "mes": "2025-08",
+        "promedio": 4.29
+      },
+      {
+        "resenas": 4,
+        "mes": "2025-10",
+        "promedio": 4.5
+      },
+      {
+        "resenas": 2,
+        "mes": "2025-11",
+        "promedio": 4.0
+      },
+      {
+        "resenas": 5,
+        "mes": "2025-12",
+        "promedio": 3.8
+      },
+      {
+        "resenas": 4,
+        "mes": "2026-01",
+        "promedio": 4.0
+      },
+      {
+        "resenas": 3,
+        "mes": "2026-02",
+        "promedio": 4.67
+      },
+      {
+        "resenas": 2,
+        "mes": "2026-03",
+        "promedio": 4.5
+      },
+      {
+        "resenas": 3,
+        "mes": "2026-05",
+        "promedio": 3.33
+      },
+      {
+        "resenas": 2,
+        "mes": "2026-06",
+        "promedio": 4.0
+      },
+      {
+        "resenas": 4,
+        "mes": "2026-07",
+        "promedio": 3.0
+      },
+      {
+        "resenas": 6,
+        "mes": "2026-09",
+        "promedio": 3.17
+      },
+      {
+        "resenas": 6,
+        "mes": "2026-10",
+        "promedio": 3.17
+      },
+      {
+        "resenas": 1,
+        "mes": "2026-11",
+        "promedio": 3.0
+      }
+    ],
+    "distribucion_estrellas": [
+      {
+        "_id": 5,
+        "cantidad": 20
+      },
+      {
+        "_id": 4,
+        "cantidad": 29
+      },
+      {
+        "_id": 3,
+        "cantidad": 14
+      },
+      {
+        "_id": 2,
+        "cantidad": 4
+      }
+    ]
+  }
+]

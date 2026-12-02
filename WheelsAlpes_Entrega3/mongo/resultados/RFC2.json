@@ -1,0 +1,65 @@
+[
+  {
+    "resenas": 4,
+    "mes": 1,
+    "promedio": 4.0,
+    "variacion": null,
+    "tendencia": "-"
+  },
+  {
+    "resenas": 3,
+    "mes": 2,
+    "promedio": 4.67,
+    "variacion": 0.67,
+    "tendencia": "sube"
+  },
+  {
+    "resenas": 2,
+    "mes": 3,
+    "promedio": 4.5,
+    "variacion": -0.17,
+    "tendencia": "baja"
+  },
+  {
+    "resenas": 3,
+    "mes": 5,
+    "promedio": 3.33,
+    "variacion": -1.17,
+    "tendencia": "baja"
+  },
+  {
+    "resenas": 2,
+    "mes": 6,
+    "promedio": 4.0,
+    "variacion": 0.67,
+    "tendencia": "sube"
+  },
+  {
+    "resenas": 4,
+    "mes": 7,
+    "promedio": 3.0,
+    "variacion": -1.0,
+    "tendencia": "baja"
+  },
+  {
+    "resenas": 6,
+    "mes": 9,
+    "promedio": 3.17,
+    "variacion": 0.17,
+    "tendencia": "sube"
+  },
+  {
+    "resenas": 6,
+    "mes": 10,
+    "promedio": 3.17,
+    "variacion": 0.0,
+    "tendencia": "estable"
+  },
+  {
+    "resenas": 1,
+    "mes": 11,
+    "promedio": 3.0,
+    "variacion": -0.17,
+    "tendencia": "baja"
+  }
+]

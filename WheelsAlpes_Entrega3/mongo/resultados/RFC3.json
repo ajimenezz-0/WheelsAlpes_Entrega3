@@ -1,0 +1,42 @@
+[
+  {
+    "documento": "1000000012",
+    "nombre": "Isabella Morales Vega",
+    "zona": "Teusaquillo",
+    "calificacion_promedio": 4.57,
+    "total_resenas": 60,
+    "pct_respondidas": 56.7,
+    "promedio_zonal": 4.34,
+    "debajo_promedio_zonal": false
+  },
+  {
+    "documento": "1000000008",
+    "nombre": "Mariana Ortiz Herrera",
+    "zona": "Barrios Unidos",
+    "calificacion_promedio": 4.41,
+    "total_resenas": 71,
+    "pct_respondidas": 5.6,
+    "promedio_zonal": 4.35,
+    "debajo_promedio_zonal": false
+  },
+  {
+    "documento": "1000000003",
+    "nombre": "Mateo Rodríguez Silva",
+    "zona": "Suba",
+    "calificacion_promedio": 3.97,
+    "total_resenas": 67,
+    "pct_respondidas": 31.3,
+    "promedio_zonal": 3.99,
+    "debajo_promedio_zonal": true
+  },
+  {
+    "documento": "1000000017",
+    "nombre": "David Mendoza Parra",
+    "zona": "Usaquén",
+    "calificacion_promedio": 2.81,
+    "total_resenas": 57,
+    "pct_respondidas": 80.7,
+    "promedio_zonal": 3.46,
+    "debajo_promedio_zonal": true
+  }
+]

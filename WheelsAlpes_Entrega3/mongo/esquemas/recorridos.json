@@ -1,0 +1,43 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Copia de lectura de un VIAJE de Oracle con sus pasajeros (solicitudes aceptadas)",
+    "required": ["_id", "fecha", "hora_salida", "punto_origen", "zona_origen", "placa", "conductor", "estado", "pasajeros"],
+    "additionalProperties": false,
+    "properties": {
+      "_id": { "bsonType": "string", "maxLength": 30, "description": "id_viaje de VIAJE en Oracle" },
+      "fecha": { "bsonType": "date" },
+      "hora_salida": { "bsonType": "int", "minimum": 0, "maximum": 2359 },
+      "punto_origen": { "bsonType": "string", "maxLength": 200 },
+      "zona_origen": { "bsonType": "string", "maxLength": 50, "description": "localidad / zona tarifaria de origen" },
+      "placa": { "bsonType": "string", "maxLength": 10 },
+      "tarifa": { "bsonType": ["double", "int", "decimal"], "minimum": 0 },
+      "distancia_km": { "bsonType": ["double", "int", "decimal"], "minimum": 0 },
+      "estado": { "enum": ["programado", "en_curso", "completado", "cancelado"] },
+      "conductor": {
+        "bsonType": "object",
+        "required": ["documento", "nombre"],
+        "additionalProperties": false,
+        "properties": {
+          "documento": { "bsonType": "string", "maxLength": 20 },
+          "nombre": { "bsonType": "string", "maxLength": 201 }
+        }
+      },
+      "pasajeros": {
+        "bsonType": "array",
+        "maxItems": 8,
+        "items": {
+          "bsonType": "object",
+          "required": ["documento", "nombre", "id_solicitud"],
+          "additionalProperties": false,
+          "properties": {
+            "documento": { "bsonType": "string", "maxLength": 20 },
+            "nombre": { "bsonType": "string", "maxLength": 201 },
+            "id_solicitud": { "bsonType": "string", "maxLength": 30 },
+            "id_parada": { "bsonType": "string", "maxLength": 30 }
+          }
+        }
+      }
+    }
+  }
+}

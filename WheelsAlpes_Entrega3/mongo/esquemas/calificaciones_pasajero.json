@@ -1,0 +1,33 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Calificacion de conductor a pasajero (RF6)",
+    "required": ["_id", "id_viaje", "conductor", "pasajero", "calificacion", "fecha_creacion"],
+    "additionalProperties": false,
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_viaje": { "bsonType": "string", "maxLength": 30 },
+      "conductor": {
+        "bsonType": "object",
+        "required": ["documento", "nombre"],
+        "additionalProperties": false,
+        "properties": {
+          "documento": { "bsonType": "string", "maxLength": 20 },
+          "nombre": { "bsonType": "string", "maxLength": 201 }
+        }
+      },
+      "pasajero": {
+        "bsonType": "object",
+        "required": ["documento", "nombre"],
+        "additionalProperties": false,
+        "properties": {
+          "documento": { "bsonType": "string", "maxLength": 20 },
+          "nombre": { "bsonType": "string", "maxLength": 201 }
+        }
+      },
+      "calificacion": { "bsonType": "int", "minimum": 1, "maximum": 5 },
+      "comentario": { "bsonType": "string", "maxLength": 300, "description": "opcional y breve" },
+      "fecha_creacion": { "bsonType": "date" }
+    }
+  }
+}
